@@ -35,7 +35,7 @@ microstates, entropy = MS(serie_1d, threshold)
 # Multidimensional time series varying microstate size
 serie_3d = rand(100, 3)
 threshold = 0.5
-microstates, entropy = MS(serie_3d, threshold, Stats_Block=3)
+microstates, entropy = MS(serie_3d, threshold, StatsBlock=3)
 ```
 
 One can also easily calculate the maximum microstate entropy as well as the threshold that maximizes it by using:
